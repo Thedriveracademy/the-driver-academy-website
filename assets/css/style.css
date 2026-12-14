@@ -604,15 +604,18 @@ p { margin: 0 0 16px; color: var(--grey-700); }
 .text-center { text-align: center; }
 .tag-row { margin-bottom: 18px; }
 
-.placeholder-note {
-  background: #fff7ed;
-  border: 1px dashed #d97706;
-  color: #92400e;
+.rules-note {
+  margin: 0;
   font-size: 0.82rem;
-  padding: 10px 14px;
-  border-radius: var(--radius);
-  margin-bottom: 20px;
+  color: var(--grey-700);
 }
+
+.rules-note a {
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.rules-note a:hover { color: var(--red); }
 
 /* ---------- Responsive ---------- */
 
